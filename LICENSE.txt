@@ -1,0 +1,291 @@
+FreshMart - Complete eCommerce Platform
+Copyright (c) 2026 Epic Studios Coffee
+================================================================================
+CODECANYON LICENSE
+================================================================================
+
+This item is licensed under the CodeCanyon Regular License or Extended License.
+The license you purchased determines your usage rights.
+
+Purchase License: https://codecanyon.net/licenses
+
+
+REGULAR LICENSE SUMMARY
+--------------------------------------------------------------------------------
+
+You CAN:
+  ✓ Use the item to create one single End Product for yourself or for one 
+    client (a "single application")
+  ✓ Modify or manipulate the item
+  ✓ Combine the item with other works to create the End Product
+  ✓ The End Product can be distributed for Free
+
+You CANNOT:
+  ✗ Sell the End Product to multiple clients
+  ✗ Re-distribute the item as stock, in a tool or template
+  ✗ Use the item in any End Product that is charged to users
+
+
+EXTENDED LICENSE SUMMARY
+--------------------------------------------------------------------------------
+
+You CAN:
+  ✓ Use the item to create one single End Product for yourself or for one 
+    client
+  ✓ Sell and make any number of copies of the single End Product
+  ✓ Modify or manipulate the item
+  ✓ Combine the item with other works to create the End Product
+  ✓ The End Product can be sold or distributed for free to multiple End Users
+
+You CANNOT:
+  ✗ Re-distribute the item as stock, in a tool or template
+  ✗ Use the item in multiple End Products
+
+
+FULL LICENSE TERMS
+--------------------------------------------------------------------------------
+
+
+
+
+================================================================================
+THIRD PARTY LICENSES
+================================================================================
+
+This item uses the following open source packages. All packages are used under
+their respective licenses:
+
+React
+  License: MIT
+  Copyright (c) Meta Platforms, Inc. and affiliates
+  https://github.com/facebook/react
+
+TypeScript
+  License: Apache 2.0
+  Copyright (c) Microsoft Corporation
+  https://github.com/microsoft/TypeScript
+
+Vite
+  License: MIT
+  Copyright (c) 2019-present, Yuxi (Evan) You and Vite contributors
+  https://github.com/vitejs/vite
+
+Tailwind CSS
+  License: MIT
+  Copyright (c) Tailwind Labs, Inc.
+  https://github.com/tailwindlabs/tailwindcss
+
+React Router
+  License: MIT
+  Copyright (c) Remix Software Inc.
+  https://github.com/remix-run/react-router
+
+Recharts
+  License: MIT
+  Copyright (c) 2015-present Recharts
+  https://github.com/recharts/recharts
+
+Framer Motion (Motion)
+  License: MIT
+  Copyright (c) 2018 Framer B.V.
+  https://github.com/framer/motion
+
+Lucide React
+  License: ISC
+  Copyright (c) 2023 Lucide Contributors
+  https://github.com/lucide-icons/lucide
+
+Sonner
+  License: MIT
+  Copyright (c) 2023 Emil Kowalski
+  https://github.com/emilkowalski/sonner
+
+React Slick
+  License: MIT
+  Copyright (c) 2014 Kiran Abburi
+  https://github.com/akiran/react-slick
+
+All third-party packages retain their original licenses and are used in 
+accordance with their terms. Full license texts can be found in the respective
+package repositories.
+
+
+IMAGES
+--------------------------------------------------------------------------------
+
+Product images are sourced from Unsplash and are used under the Unsplash License:
+
+Unsplash License:
+  All photos can be downloaded and used for free
+  Commercial and non-commercial purposes
+  No permission needed (though attribution is appreciated)
+  License: https://unsplash.com/license
+
+Image Credits:
+  All product images from Unsplash.com
+  Photographers credited where applicable
+  Thank you to all Unsplash contributors
+
+
+================================================================================
+SUPPORT
+================================================================================
+
+Support Period:
+  6 months of support included with your purchase
+  Support can be extended through CodeCanyon
+
+Support Includes:
+  ✓ Answering questions about features
+  ✓ Assistance with installation
+  ✓ Help with customization
+  ✓ Bug fixes and patches
+  ✓ Item updates
+
+Support Does NOT Include:
+  ✗ Custom development or modifications beyond item scope
+  ✗ Integration with third-party services not mentioned in documentation
+  ✗ Installation on your server (basic guidance provided)
+  ✗ Customization or modifications (guidance provided, implementation not included)
+
+How to Get Support:
+  1. Visit the item support page on CodeCanyon
+  2. Submit a support ticket with detailed information
+  3. Include screenshots if reporting issues
+  4. Response time: 24-48 hours (business days)
+
+Before Requesting Support:
+  - Read the documentation thoroughly (DOCUMENTATION.md)
+  - Check the troubleshooting section
+  - Verify all installation steps were followed correctly
+  - Search for similar issues in support history
+
+
+================================================================================
+UPDATES
+================================================================================
+
+Update Policy:
+  ✓ Free lifetime updates
+  ✓ Bug fixes and security patches
+  ✓ Compatibility updates for new browser versions
+  ✓ Dependency updates to maintain security
+  ✓ New features based on user feedback
+  ✓ Documentation improvements
+
+Update Notifications:
+  Updates will be released through CodeCanyon
+  You'll be notified via email when updates are available
+  Check your CodeCanyon account for update downloads
+
+Changelog:
+  All changes are documented in CHANGELOG.md
+  Review changelog before updating
+
+
+================================================================================
+WARRANTY DISCLAIMER
+================================================================================
+
+This item is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied,
+including but not limited to the warranties of merchantability, fitness for a
+particular purpose and non-infringement.
+
+In no event shall the authors or copyright holders be liable for any claim,
+damages or other liability, whether in an action of contract, tort or otherwise,
+arising from, out of or in connection with the item or the use or other dealings
+in the item.
+
+
+================================================================================
+LIMITATION OF LIABILITY
+================================================================================
+
+To the maximum extent permitted by applicable law, in no event will the author
+be liable for any indirect, special, incidental, or consequential damages 
+arising out of the use of or inability to use the item, even if the author has
+been advised of the possibility of such damages.
+
+Some jurisdictions do not allow the exclusion or limitation of incidental or
+consequential damages, so the above limitation or exclusion may not apply to you.
+
+
+================================================================================
+GENERAL TERMS
+================================================================================
+
+Governing Law:
+  This license shall be governed by and construed in accordance with the laws
+  of the jurisdiction where the author resides, without regard to its conflict
+  of law provisions.
+
+Severability:
+  If any provision of this license is found to be unenforceable or invalid,
+  that provision will be limited or eliminated to the minimum extent necessary
+  so that this license will otherwise remain in full force and effect.
+
+Entire Agreement:
+  This license constitutes the entire agreement between you and the author
+  with respect to the item and supersedes all prior or contemporaneous
+  understandings regarding such subject matter.
+
+
+================================================================================
+CONTACT INFORMATION
+================================================================================
+
+For questions about this license or the item:
+  - Visit the item page on CodeCanyon
+  - Use the support system on CodeCanyon
+  - Message the author through CodeCanyon
+
+For pre-sale questions:
+  - Use the "Contact Author" button on the item page
+  - Check the FAQ section in the item description
+
+
+================================================================================
+ACKNOWLEDGMENTS
+================================================================================
+
+Special thanks to:
+  - The React team at Meta
+  - The TypeScript team at Microsoft
+  - The Tailwind Labs team
+  - All open source contributors
+  - The Unsplash photographer community
+  - CodeCanyon and Envato for the platform
+
+
+================================================================================
+IMPORTANT NOTES
+================================================================================
+
+1. This license applies ONLY to the FreshMart item purchased from CodeCanyon
+2. Third-party packages have their own licenses (see above)
+3. You must comply with both this license and third-party licenses
+4. Images from Unsplash have their own license terms
+5. Read the full documentation before using the item
+6. Keep proof of purchase for support eligibility
+7. Check for updates regularly to ensure security
+
+
+================================================================================
+
+Last Updated: February 7, 2026
+Version: 1.0.0
+
+For the most up-to-date license information, visit:
+https://codecanyon.net/licenses
+
+================================================================================
+
+Thank you for purchasing FreshMart!
+We hope you build something amazing with it.
+
+If you enjoy this item, please consider leaving a review on CodeCanyon.
+Your feedback helps us improve and helps other buyers make informed decisions.
+
+Happy coding! 🚀
+
+================================================================================
